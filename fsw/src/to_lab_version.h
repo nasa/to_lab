@@ -24,7 +24,7 @@
 #define TO_LAB_VERSION_H
 
 /* Development Build Macro Definitions */
-#define TO_LAB_BUILD_NUMBER   1 /*!< Development Build: Number of commits since baseline */
+#define TO_LAB_BUILD_NUMBER   2
 #define TO_LAB_BUILD_BASELINE "v7.0.2"
 #define TO_LAB_BUILD_CODENAME "Draco" /**< @brief: Development: Code name for the current build */
 
